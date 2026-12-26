@@ -1,0 +1,58 @@
+{
+  "dataset_rows": 5574,
+  "unique_usable_rows": 5159,
+  "removed_rows": 415,
+  "conflicting_text_groups_removed": 0,
+  "train_rows": 4127,
+  "test_rows": 1032,
+  "seed": 42,
+  "accuracy": 0.9854651162790697,
+  "majority_baseline_accuracy": 0.875968992248062,
+  "classification_report": {
+    "ham": {
+      "precision": 0.9922480620155039,
+      "recall": 0.9911504424778761,
+      "f1-score": 0.991698948533481,
+      "support": 904.0
+    },
+    "spam": {
+      "precision": 0.937984496124031,
+      "recall": 0.9453125,
+      "f1-score": 0.9416342412451362,
+      "support": 128.0
+    },
+    "accuracy": 0.9854651162790697,
+    "macro avg": {
+      "precision": 0.9651162790697674,
+      "recall": 0.968231471238938,
+      "f1-score": 0.9666665948893085,
+      "support": 1032.0
+    },
+    "weighted avg": {
+      "precision": 0.9855176972537708,
+      "recall": 0.9854651162790697,
+      "f1-score": 0.9854893724357018,
+      "support": 1032.0
+    }
+  },
+  "confusion_matrix_labels": [
+    "ham",
+    "spam"
+  ],
+  "confusion_matrix": [
+    [
+      896,
+      8
+    ],
+    [
+      7,
+      121
+    ]
+  ],
+  "training_seconds": 0.21744769997894764,
+  "prediction_median_ms": 0.42955006938427687,
+  "prediction_p95_ms": 0.7784349727444348,
+  "sklearn_version": "1.8.0",
+  "python_version": "3.12.1",
+  "joblib_version": "1.5.3"
+}

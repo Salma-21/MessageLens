@@ -1,0 +1,21 @@
+MessageLens | Type a message, /examples, or /quit. Messages stay on this device.
+
+Message> LIKELY SPAM
+Spam model score: 99.6%
+Prediction time: 5.70 ms
+Toward spam: call, claim, free, won, prize
+Toward legitimate: you
+
+
+Message> LIKELY LEGITIMATE
+Spam model score: 1.0%
+Prediction time: 6.30 ms
+Toward spam: for, are, arrive
+Toward legitimate: me, when, still, hey, lunch
+
+
+Message> Not enough recognized words. Try a longer English message.
+
+Message> Enter a message first.
+
+Message> 
